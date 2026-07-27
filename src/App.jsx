@@ -94,7 +94,7 @@ function App() {
       <div style={{ position: 'relative', zIndex: 1 }}>
         <header className="header">
           <nav className="nav-container">
-            <a href="https://portfolio-maniii.vercel.app" target="_blank" rel="noopener noreferrer" className="logo" style={{ display: 'block', textDecoration: 'none', color: '#f8fafc', fontWeight: '900', fontSize: '1.8rem', letterSpacing: '2px', fontFamily: '"Playfair Display", serif', lineHeight: '1.1' }}>
+            <a href="https://maniii.vercel.app" target="_blank" rel="noopener noreferrer" className="logo" style={{ display: 'block', textDecoration: 'none', color: '#f8fafc', fontWeight: '900', fontSize: '1.8rem', letterSpacing: '2px', fontFamily: '"Playfair Display", serif', lineHeight: '1.1' }}>
               D MANIVANNAN
             </a>
             <ul className="nav-links">
