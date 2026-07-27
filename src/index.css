@@ -177,7 +177,15 @@ body {
   100% { transform: translate(20px, 30px); }
 }
 
+.mobile-break {
+  display: none;
+}
+
 @media (max-width: 768px) {
+  .mobile-break {
+      display: block;
+  }
+
   .nav-container {
       flex-direction: column;
       gap: 1rem;

@@ -58,9 +58,10 @@ function App() {
             fontSize: 'clamp(2.5rem, 8vw, 4rem)', color: '#f8fafc', textTransform: 'uppercase', fontWeight: '800',
             background: 'linear-gradient(to right, #3b82f6, #8b5cf6, #10b981)',
             WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent',
-            animation: 'intro-text 2.5s ease-out forwards'
+            animation: 'intro-text 2.5s ease-out forwards',
+            textAlign: 'center'
           }}>
-            Manivannan
+            MANI<br className="mobile-break" />VANNAN
           </h1>
           <style>{`
             @keyframes intro-text {
@@ -93,8 +94,8 @@ function App() {
       <div style={{ position: 'relative', zIndex: 1 }}>
         <header className="header">
           <nav className="nav-container">
-            <a href="#" className="logo" style={{ display: 'flex', alignItems: 'center', textDecoration: 'none', color: '#f8fafc', fontWeight: '900', fontSize: '1.8rem', letterSpacing: '2px', fontFamily: '"Playfair Display", serif' }}>
-              MANIVANNAN D
+            <a href="https://portfolio-maniii.vercel.app" target="_blank" rel="noopener noreferrer" className="logo" style={{ display: 'block', textDecoration: 'none', color: '#f8fafc', fontWeight: '900', fontSize: '1.8rem', letterSpacing: '2px', fontFamily: '"Playfair Display", serif', lineHeight: '1.1' }}>
+              D MANIVANNAN
             </a>
             <ul className="nav-links">
               <li><a href="#about">About</a></li>
